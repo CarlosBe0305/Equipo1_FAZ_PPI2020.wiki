@@ -49,11 +49,5 @@
 | Contacto | Calle 44 N 52 – 165, Centro Administrativo la Alpujarra – Palacio Municipal. Piso, Medellín, Antioquia. Teléfono: (4) 3855903  |
 | Responsabilidades | Verificar y tomar acciones sobre ellos, los nuevos baches de la ciudad.. |
 | Conocimiento | Conoce la Infraestructura de la ciudad de Medellín  |
-| Disponibilidad | Domingo     Cerrado
-Lunes	      08:00 a 17:30
-Martes	      08:00 a 17:30
-Miércoles     08:00 a 17:30
-Jueves        08:00 a 17:30
-Viernes       08:00 a 17:30
-Sábado        Cerrado  |
+| Disponibilidad | Domingo     Cerrado Lunes	      08:00 a 17:30 Martes	      08:00 a 17:30 Miércoles     08:00 a 17:30 Jueves        08:00 a 17:30 Viernes       08:00 a 17:30 Sábado        Cerrado  |
 | Objetivos | Conocer la ubicación de los nuevos baches de la ciudad de Medellín, para hacerles mantenimiento.  |
