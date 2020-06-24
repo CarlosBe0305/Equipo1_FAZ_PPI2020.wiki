@@ -44,13 +44,6 @@
 | Disponibilidad | Domingo  Cerrado , Lunes  08:00 a 17:30 , Martes   08:00 a 17:30 , Miércoles   08:00 a 17:30 , Jueves  08:00 a 17:30 ,  Viernes    08:00 a 17:30 , Sábado  Cerrado  |
 | Objetivos | Conocer la ubicación de los nuevos baches de la ciudad de Medellín, para hacerles mantenimiento.  |
 
-# ALCANCE O DETERMINACIÓN 
->Desarrollar una aplicación móvil que cuente con las siguientes funcionalidades:
->* Ubicar al usuario en el mapa utilizando el GPS y de tal manera enviarle constantes notificaciones sobre los huecos o baches que se encuentren cercanos.
->* Mostrarle vías alternas las cuales no presenten daños en la malla vial.
->* Detectar huecos o baches no registrados a través del sensor acelerómetro utilizando la capacidad de medir desniveles, y en el caso de una confusión por parte del sistema preguntarle al usuario que fue el desnivel para verificar y confirmar el daño que surgió. 
->* Indicar pequeños Tips semanales al usuario, para el manejo del volante, en busca de una aplicación más pedagógica.
-
 # MISIÓN Y VISIÓN
 >##  MISIÓN
 > Desarrollar y hacer entrega de la aplicación web Bumpy Roads con una idea innovadora, competitiva, eficiente y productiva con el propósito de brindar un servicio a los ciudadanos con vehículo automotor de la ciudad de Medellín, generando más seguridad y menos accidentalidad a la hora de transitar por las vías de dicha ciudad. 
