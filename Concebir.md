@@ -25,3 +25,35 @@
 | Conocimiento | Sabe conducir un vehículo automotor  |
 | Disponibilidad | Dependiente del usuario  |
 | Objetivos | Es el usuario final por lo tanto necesita el sistema lo más pronto posible, este debe ser fácil de operar y cumplir con los requisitos propuestos  |
+
+>##  Politécnico Jaime Isaza Cadavid
+| Comando | Descripción |
+| --- | --- |
+| Nombre  | Lorena Flórez |
+| Función | Docente  |
+| Relevancia | Alta  |
+| Rol en el sistema | Directora de la media técnica en desarrollo de software en la Institución Educativa Francisco Antonio Zea  |
+| Contacto | Lorena.florez@iefaz.edu.co  |
+| Responsabilidades | Dirigir la media técnica en desarrollo de software de la institución educativa Francisco Antonio Zea, asesorar y acompañar el desarrollo del proyecto pedagógico integrador. |
+| Conocimiento | Ingeniera de sistemas de la universidad Nacional  |
+| Disponibilidad | Miércoles, jueves y viernes en el horario de 8 am a 11 am  |
+| Objetivos | Completar exitosamente el acompañamiento al proyecto pedagógico integrador con la aplicación móvil finalizada.  |
+
+>##  Secretaria de Infraestructura
+| Comando | Descripción |
+| --- | --- |
+| Nombre  | Secretaría de infraestructura |
+| Función | Entidad gubernamental  |
+| Relevancia | Media  |
+| Rol en el sistema | Secretaría de infraestructura – Entidad gubernamental  |
+| Contacto | Calle 44 N 52 – 165, Centro Administrativo la Alpujarra – Palacio Municipal. Piso, Medellín, Antioquia. Teléfono: (4) 3855903  |
+| Responsabilidades | Verificar y tomar acciones sobre ellos, los nuevos baches de la ciudad.. |
+| Conocimiento | Conoce la Infraestructura de la ciudad de Medellín  |
+| Disponibilidad | Domingo     Cerrado
+Lunes	      08:00 a 17:30
+Martes	      08:00 a 17:30
+Miércoles     08:00 a 17:30
+Jueves        08:00 a 17:30
+Viernes       08:00 a 17:30
+Sábado        Cerrado  |
+| Objetivos | Conocer la ubicación de los nuevos baches de la ciudad de Medellín, para hacerles mantenimiento.  |
