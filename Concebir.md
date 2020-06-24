@@ -14,7 +14,7 @@
 
 # DESCRIPCIÓN DE LOS INTERESADOS
 | Ciudadanos de la ciudad de Medellín con vehículos automotores |
-| ------------- | 
+| ------------- | ------------- |
 | Nombre:  | Ciudadano.  |
 | Función: | Usuario.  |
 | Relevancia: | Alta.  |
