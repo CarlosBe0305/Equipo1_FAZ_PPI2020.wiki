@@ -60,3 +60,7 @@
 | Mario de Jesus Ríos Ríos | Usuario- Conductor | Bumpy Roads es util e importante ya que permite conducir con mayor seguridad por las vías de Medellín, y así, prevenir accidentes causados por baches. | Conductores de la ciudad de Medellin | Mario Ríos Ríos |
 | Walter Freddy Benítez Holguín | Usuario- Conductor | Bumpy Roads es importante ya que ayuda a proteger la vida de todos los ciudadanos apoyando a la Seguridad Vial de Medellín. | Conductores de la ciudad de Medellín | Walter Benítez |
 | Carlos Alberto Bedoya Restrepo | Usuario- Conductor | Bumpy Roads es importante y util ya que ayuda a los conductores a transitar con seguridad en la ciudad de Medellìn . | Conductores que transitan en la ciudad de Medellín | Carlos Bedoya |
+
+| Nombre del usuario | 
+| --- |
+| Gloria Estela Bustamante Arango | Usuario- Conductor |
