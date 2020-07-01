@@ -61,6 +61,7 @@
 | Walter Freddy Benítez Holguín | Usuario- Conductor | Bumpy Roads es importante ya que ayuda a proteger la vida de todos los ciudadanos apoyando a la Seguridad Vial de Medellín. | Conductores de la ciudad de Medellín | Walter Benítez |
 | Carlos Alberto Bedoya Restrepo | Usuario- Conductor | Bumpy Roads es importante y util ya que ayuda a los conductores a transitar con seguridad en la ciudad de Medellìn . | Conductores que transitan en la ciudad de Medellín | Carlos Bedoya |
 
-| Nombre del usuario | 
+
+| Visiòn | 
 | --- |
 | Gloria Estela Bustamante Arango | Usuario- Conductor |
