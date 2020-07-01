@@ -53,3 +53,10 @@
 >##  VISIÓN
 >Es un servicio para los ciudadanos con vehículos automotores de la ciudad de Medellín que tienen que tienen que conducir por las vías de la ciudad de Medellín en las que se encuentran con huecos o baches constantemente, se llama Bumpy Roads y es una aplicación web que permitirá informar, mostrar y detectar baches en las vías de la ciudad, a diferencia de recordar su ubicación o estar constantemente alerta, nuestro producto le brinda tranquilidad y precaución a los conductores para tener un recorrido más seguro.
 
+# VALIDACIÓN DE USUARIOS
+| Nombre del usuario | Cargo | ¿Por qué es importante y útil la idea de proyecto? | ¿Cuál es su público (a quién le servirá)? | Firma |
+| --- | --- | --- | --- | --- |
+| Gloria Estela Bustamante Arango | Usuario- Conductor | Bumpy Roads es importante ya que busca bajar el indice de accidentalidad en la ciudad a causa de los bches en la malla vial. | Ciudadanos con vehiculos automotores de la ciudad de Medellin | Gloria Estela Bustamante |
+| Mario de Jesus Ríos Ríos | Usuario- Conductor | Bumpy Roads es util e importante ya que permite conducir con mayor seguridad por las vías de Medellín, y así, prevenir accidentes causados por baches. | Conductores de la ciudad de Medellin | Mario Ríos Ríos |
+| Walter Freddy Benítez Holguín | Usuario- Conductor | Bumpy Roads es importante ya que ayuda a proteger la vida de todos los ciudadanos apoyando a la Seguridad Vial de Medellín. | Conductores de la ciudad de Medellín | Walter Benítez |
+| Carlos Alberto Bedoya Restrepo | Usuario- Conductor | Bumpy Roads es importante y util ya que ayuda a los conductores a transitar con seguridad en la ciudad de Medellìn . | Conductores que transitan en la ciudad de Medellín | Carlos Bedoya |
