@@ -20,7 +20,7 @@
 | Conocimiento | Sabe conducir un vehículo automotor  |
 | Disponibilidad | Dependiente del usuario  |
 | Objetivos | Es el usuario final por lo tanto necesita el sistema lo más pronto posible, este debe ser fácil de operar y cumplir con los requisitos propuestos  |
-| Impacto | El usuario realiza un buen uso de Bumby Roads y alimenta el sistema a partir de su uso. |
+
 >##  Politécnico Jaime Isaza Cadavid
 | Comando | Descripción |
 | --- | --- |
@@ -33,7 +33,6 @@
 | Conocimiento | Ingeniera de sistemas de la universidad Nacional  |
 | Disponibilidad | Miércoles, jueves y viernes en el horario de 8 am a 11 am  |
 | Objetivos | Completar exitosamente el acompañamiento al proyecto pedagógico integrador con la aplicación móvil finalizada.  |
-| Impacto | El politécnico Jaime Isaza Cadavid asesora y acompaña la realización del proyecto Bumpy Roads. |
 
 >##  Secretaria de Infraestructura
 | Comando | Descripción |
@@ -47,7 +46,6 @@
 | Conocimiento | Conoce la Infraestructura de la ciudad de Medellín  |
 | Disponibilidad | Domingo  Cerrado , Lunes  08:00 a 17:30 , Martes   08:00 a 17:30 , Miércoles   08:00 a 17:30 , Jueves  08:00 a 17:30 ,  Viernes    08:00 a 17:30 , Sábado  Cerrado  |
 | Objetivos | Conocer la ubicación de los nuevos baches de la ciudad de Medellín, para hacerles mantenimiento.  |
-| Impacto | La secretaria de infraestructura brinda apoyo a Bumpy Roads frente a la verificación de los baches existentes en las vías de la ciudad. | 
 
 # MISIÓN Y VISIÓN
 >##  MISIÓN
