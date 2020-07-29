@@ -65,6 +65,18 @@ Dado que el Usuario se encuentre en el Modo Exploración cuando realice el gesto
 > > Escenario 3:
 Dado que el Usuario se encuentre en el Modo Exploración cuando realice el gesto de alejar sobre el Mapa en la Pantalla, Entonces tendrá una imagen mas lejana de la zona en la que realizo el gesto.
 # Mapa de Historias de Usuario
+
+> ## 7. COMO usuario NECESITO poder acceder a una barra de búsqueda PARA poder consultar los lugares que necesito indagar, explorar y saber información como los baches en el recorrido de su encuentro y las vías alternas para un óptimo trayecto.
+
+> ### CRITERIOS DE ACEPTACIÓN
+> > Escenario 1:
+Dado que el usuario se encuentre en la aplicación, cuando haga click en la barra de búsqueda, entonces podrá ingresar el nombre del lugar del que desea saber información.
+
+> > Escenario 2:
+Dado que el usuario haya ingresado el nombre de un lugar en la barra de búsqueda, cuando el usuario presione en uno de los resultados, entonces podrá ver la información que requiere de ese lugar.
+
+> > Escenario 3:
+Dado que el usuario ingrese a la barra de búsqueda un lugar que no sea reconocido por el sistema, cuando presione buscar en la barra, entonces el sistema enviará un mensaje al usuario donde le notifique que no se ha encontrado un resultado con ese lugar.
 ![mapa](https://user-images.githubusercontent.com/66378453/88744587-69ead880-d10d-11ea-8f60-28aa590ef807.PNG)
 
 # [Prototipo de alta fidelidad con navegabilidad](https://xd.adobe.com/view/a3df8e33-85aa-4482-a8f1-f630e5789ddf-f68c/?fullscreen&hints=off)
