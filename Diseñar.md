@@ -20,3 +20,4 @@
 > > ![Criterios de Aceptación_5](https://user-images.githubusercontent.com/55889668/88742577-2e99db00-d108-11ea-84f4-8de767b70299.png)
 
 # Mapa de Historias de Usuario
+![mapa](https://user-images.githubusercontent.com/66378453/88744587-69ead880-d10d-11ea-8f60-28aa590ef807.PNG)
