@@ -65,10 +65,7 @@
 # Historias de Usuario
 
 > ## 1. COMO usuario no registrado NECESITO registrarme en la aplicación PARA ser reconocido por esta y poder hacer uso de los servicios que brinda
-> en la lista Registro e Inicio de Sesión
-> Descripción
-> Editar
-> > CRITERIOS DE ACEPTACIÓN
+> ### CRITERIOS DE ACEPTACIÓN
 > > Escenario 1:
 > > Dado que el usuario haya ingresado sus datos en los campos y estos sean válidos y estos no estén ya almacenados en la base de datos, cuando el usuario presione el botón de REGISTRARSE, entonces la aplicación los ingresara a la base de datos y permitirá al usuario ingresar a la aplicación.
 
