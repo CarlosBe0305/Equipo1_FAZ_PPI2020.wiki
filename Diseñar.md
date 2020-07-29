@@ -63,6 +63,23 @@
 | 3. Secretaria de Infraestructura de Medellín: interesada en conocer las condiciones de la malla vial de Medellín.   | 3. Tranquilidad y seguridad a la hora de conducir.   
 
 # Historias de Usuario
+
+> ## 1. COMO usuario no registrado NECESITO registrarme en la aplicación PARA ser reconocido por esta y poder hacer uso de los servicios que brinda
+> en la lista Registro e Inicio de Sesión
+> Descripción
+> Editar
+> > CRITERIOS DE ACEPTACIÓN
+> > Escenario 1:
+> > Dado que el usuario haya ingresado sus datos en los campos y estos sean válidos y estos no estén ya almacenados en la base de datos, cuando el usuario presione el botón de REGISTRARSE, entonces la aplicación los ingresara a la base de datos y permitirá al usuario ingresar a la aplicación.
+
+> > Escenario 2:
+> > Dado que el usuario haya ingresado sus datos en los campos de Registro y estos no sean validos y no estén ya almacenados en la base de datos, cuando el usuario presione el botón de REGISTRARSE, entonces la aplicación le enviara un mensaje que le notifique al usuario que esos datos no son validos y debe de cambiarlos.
+
+> > Escenario 3:
+> > Dado que el usuario haya ingresado sus datos en los campos de Registro y estos sean validos y ya estén almacenados en la base de datos, cuando el usuario presione el botón de REGISTRARSE, entonces la aplicación le enviara un mensaje que le notifique al usuario que esos datos ya han sido registrados en la base de datos y debe de cambiarlos.
+
+> > Escenario 4:
+> > Dado que el usuario haya ingresado sus datos en los campos de Registro y algunos de estos están vacíos , cuando el usuario presione el botón de REGISTRARSE, entonces la aplicación le enviara un mensaje que le notifique al usuario que algunos de los campos están vacíos y debe de completarlos
 > ![Historias de Usuario](https://user-images.githubusercontent.com/55889668/88742579-2e99db00-d108-11ea-9a1f-6acc5f27acd7.png)
 > ## Criterios de Aceptación
 > > ![Criterios de Aceptación_1](https://user-images.githubusercontent.com/55889668/88742570-2cd01780-d108-11ea-8f51-781c2009dac2.png)
