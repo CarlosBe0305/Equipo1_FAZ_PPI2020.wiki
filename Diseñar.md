@@ -4,13 +4,14 @@
 ![p2](https://user-images.githubusercontent.com/66378453/88743530-8f2a1780-d10a-11ea-9e73-36553210ee6e.PNG)
 ![p3](https://user-images.githubusercontent.com/66378453/88743545-92bd9e80-d10a-11ea-87b8-d3531c23c3fa.PNG)
 ![p4](https://user-images.githubusercontent.com/66378453/88743550-96e9bc00-d10a-11ea-80a7-c8ce809bf1da.PNG)
-![p5](https://user-images.githubusercontent.com/66378453/88743556-9a7d4300-d10a-11ea-96da-cd1bab94ffcb.PNG)
+![p5 2](https://user-images.githubusercontent.com/66378453/88856997-1931b900-d1bb-11ea-90a0-74417b40439a.PNG)
 ![p6](https://user-images.githubusercontent.com/66378453/88743565-a10bba80-d10a-11ea-9873-dbfd51b93c81.PNG)
 ![p8](https://user-images.githubusercontent.com/66378453/88743577-a6690500-d10a-11ea-8315-d21d84761a99.PNG)
 ![p7](https://user-images.githubusercontent.com/66378453/88743587-aa952280-d10a-11ea-981b-d4cd55cd2d17.PNG)
 ![p9](https://user-images.githubusercontent.com/66378453/88743929-943b9680-d10b-11ea-9956-d97adba9274a.PNG)
 ![p10](https://user-images.githubusercontent.com/66378453/88743932-99004a80-d10b-11ea-89e8-bea01c693282.PNG)
-![p5 1](https://user-images.githubusercontent.com/66378453/88856789-b5a78b80-d1ba-11ea-8db9-258044fbd0f0.PNG)
+
+
 
 # Historias de Usuario y Criterios de Aceptación
 
