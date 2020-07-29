@@ -38,6 +38,13 @@
 | Disponibilidad | Domingo  Cerrado , Lunes  08:00 a 17:30 , Martes   08:00 a 17:30 , Miércoles   08:00 a 17:30 , Jueves  08:00 a 17:30 ,  Viernes    08:00 a 17:30 , Sábado  Cerrado  |
 | Objetivos | Conocer la ubicación de los nuevos baches de la ciudad de Medellín, para hacerles mantenimiento.  |
 
+# TABLERO DE VISIÓN 
+| Interesados | Necesidades | Características del producto | Beneficios |
+| ---         |     --- |     ---      |          --- |
+| 1. Ciudadanos de la ciudad de Medellín con vehículos automotores: usuarios finales de la aplicación.   | 1. Disminuir el número de accidentes provocados por los baches.    | 1. Mostrar a los usuarios los baches que hay en las vías de la ciudad de Medellín.     | 1.	Brindar tranquilidad y precaución a los conductores para tener un recorrido más seguro.    |
+| 2. Politécnico Jaime Isaza Cadavid: interesados en brindar la asesoría para el desarrollo del producto.   | 2. Disminuir el número de daños automotores.   | 2. Reconocer los baches no registrados anteriormente.    | 2. Brindar conocimiento de los baches a la Secretaria de Infraestructura.   |
+| 3. Secretaria de Infraestructura de Medellín: interesada en conocer las condiciones de la malla vial de Medellín.   | 3. Tranquilidad y seguridad a la hora de conducir.   
+
 # Prototipo Sucio o de Baja Fidelidad
 ![p1](https://user-images.githubusercontent.com/66378453/88743520-889ba000-d10a-11ea-99eb-7186e04d654d.PNG)
 ![p2](https://user-images.githubusercontent.com/66378453/88743530-8f2a1780-d10a-11ea-9e73-36553210ee6e.PNG)
