@@ -96,7 +96,7 @@
 
 
 > ## 4. COMO conductor NECESITO ver las rutas que cuentan con un mejor estado PARA tener un recorrido menos riesgoso en cuanto a la cantidad de baches en las vías
-> ### CRITERIOS DE ACEPTACIÓN
+ ### CRITERIOS DE ACEPTACIÓN
 > > Escenario 1:
 Dado que el usuario se encuentra en modo conducción cuando la vía predeterminada para llegar al Destino no se encuentra en el mejor estado, y el sistema reconoce que hay vías alternas en mejor estado, entonces el sistema le recomendará estas vías al usuario.
 > ![Historias de Usuario](https://user-images.githubusercontent.com/55889668/88742579-2e99db00-d108-11ea-9a1f-6acc5f27acd7.png)
