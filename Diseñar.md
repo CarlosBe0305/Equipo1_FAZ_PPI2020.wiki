@@ -77,6 +77,18 @@
 
 > > Escenario 4:
 > > Dado que el usuario haya ingresado sus datos en los campos de Registro y algunos de estos están vacíos, cuando el usuario presione el botón de REGISTRARSE, entonces la aplicación le enviara un mensaje que le notifique al usuario que algunos de los campos están vacíos y debe de completarlos
+
+
+> ## 2. COMO usuario ya registrado en la aplicación NECESITO iniciar sesión PARA ser reconocido por esta y poder hacer uso de los servicios que brinda.
+en la lista Registro e Inicio de Sesión
+
+> ### CRITERIOS DE ACEPTACIÓN
+> > Escenario 1:
+Dado que el usuario haya ingresado sus datos en los campos y estos sean válidos y estos estén ya almacenados en la base de datos, cuando el usuario presione el botón de INICIAR SESIÓN, entonces el sistema permitirá al usuario ingresar a la aplicación.
+
+> > Escenario 2:
+Dado que el usuario haya ingresado sus datos en los campos de Inicio de sesión y estos sean validos y no estén almacenados en la base de datos, cuando el usuario presione el botón de INICIAR SESIÓN, entonces la aplicación le enviara un mensaje que le notifique al usuario que esos datos no están almacenados en la base de datos y que debe de registrarse.
+
 > ![Historias de Usuario](https://user-images.githubusercontent.com/55889668/88742579-2e99db00-d108-11ea-9a1f-6acc5f27acd7.png)
 > ## Criterios de Aceptación
 > > ![Criterios de Aceptación_1](https://user-images.githubusercontent.com/55889668/88742570-2cd01780-d108-11ea-8f51-781c2009dac2.png)
