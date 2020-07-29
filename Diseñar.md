@@ -1,4 +1,4 @@
-# Prototipo sucio o de baja fidelidad
+# Prototipo Sucio o de Baja Fidelidad
 ![p1](https://user-images.githubusercontent.com/66378453/88743520-889ba000-d10a-11ea-99eb-7186e04d654d.PNG)
 ![p2](https://user-images.githubusercontent.com/66378453/88743530-8f2a1780-d10a-11ea-9e73-36553210ee6e.PNG)
 ![p3](https://user-images.githubusercontent.com/66378453/88743545-92bd9e80-d10a-11ea-87b8-d3531c23c3fa.PNG)
@@ -21,3 +21,5 @@
 
 # Mapa de Historias de Usuario
 ![mapa](https://user-images.githubusercontent.com/66378453/88744587-69ead880-d10d-11ea-8f60-28aa590ef807.PNG)
+
+
