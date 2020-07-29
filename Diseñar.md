@@ -96,17 +96,21 @@
 
 
 > ## 4. COMO conductor NECESITO ver las rutas que cuentan con un mejor estado PARA tener un recorrido menos riesgoso en cuanto a la cantidad de baches en las vías
- ### CRITERIOS DE ACEPTACIÓN
+> ### CRITERIOS DE ACEPTACIÓN
 > > Escenario 1:
 Dado que el usuario se encuentra en modo conducción cuando la vía predeterminada para llegar al Destino no se encuentra en el mejor estado, y el sistema reconoce que hay vías alternas en mejor estado, entonces el sistema le recomendará estas vías al usuario.
-> ![Historias de Usuario](https://user-images.githubusercontent.com/55889668/88742579-2e99db00-d108-11ea-9a1f-6acc5f27acd7.png)
-> ## Criterios de Aceptación
-> > ![Criterios de Aceptación_1](https://user-images.githubusercontent.com/55889668/88742570-2cd01780-d108-11ea-8f51-781c2009dac2.png)
-> > ![Criterios de Aceptación_2](https://user-images.githubusercontent.com/55889668/88742571-2d68ae00-d108-11ea-862a-8a7437d1c92c.png)
-> > ![Criterios de Aceptación_3](https://user-images.githubusercontent.com/55889668/88742573-2e014480-d108-11ea-8e1a-ea5470ff039a.png)
-> > ![Criterios de Aceptación_4](https://user-images.githubusercontent.com/55889668/88742574-2e014480-d108-11ea-868b-63c23d7ce999.png)
-> > ![Criterios de Aceptación_5](https://user-images.githubusercontent.com/55889668/88742577-2e99db00-d108-11ea-84f4-8de767b70299.png)
 
+
+> ## 5. COMO usuario NECESITO ver el mapa completo de Medellín PARA poder navegar en él y mantenerme Informado de cuales son las vías con mejor y peor estado para Conducir
+> ###CRITERIOS DE ACEPTACIÓN
+> > Escenario 1:
+Dado que el Usuario se encuentre en el Modo Exploración cuando deslice sobre el Mapa en la Pantalla, Entonces podrá visualizar las zonas del Mapa que no eran Visibles.
+
+> > Escenario 2:
+Dado que el Usuario se encuentre en el Modo Exploración cuando realice el gesto de acercar sobre el Mapa en la Pantalla, Entonces tendrá una imagen mas cercana de la zona en la que realizo el gesto.
+
+> > Escenario 3:
+Dado que el Usuario se encuentre en el Modo Exploración cuando realice el gesto de alejar sobre el Mapa en la Pantalla, Entonces tendrá una imagen mas lejana de la zona en la que realizo el gesto.
 # Mapa de Historias de Usuario
 ![mapa](https://user-images.githubusercontent.com/66378453/88744587-69ead880-d10d-11ea-8f60-28aa590ef807.PNG)
 
