@@ -80,15 +80,25 @@
 
 
 > ## 2. COMO usuario ya registrado en la aplicación NECESITO iniciar sesión PARA ser reconocido por esta y poder hacer uso de los servicios que brinda.
-en la lista Registro e Inicio de Sesión
 
 > ### CRITERIOS DE ACEPTACIÓN
 > > Escenario 1:
-Dado que el usuario haya ingresado sus datos en los campos y estos sean válidos y estos estén ya almacenados en la base de datos, cuando el usuario presione el botón de INICIAR SESIÓN, entonces el sistema permitirá al usuario ingresar a la aplicación.
+> > Dado que el usuario haya ingresado sus datos en los campos y estos sean válidos y estos estén ya almacenados en la base de datos, cuando el usuario presione el botón de INICIAR SESIÓN, entonces el sistema permitirá al usuario ingresar a la aplicación.
 
 > > Escenario 2:
-Dado que el usuario haya ingresado sus datos en los campos de Inicio de sesión y estos sean validos y no estén almacenados en la base de datos, cuando el usuario presione el botón de INICIAR SESIÓN, entonces la aplicación le enviara un mensaje que le notifique al usuario que esos datos no están almacenados en la base de datos y que debe de registrarse.
+> > Dado que el usuario haya ingresado sus datos en los campos de Inicio de sesión y estos sean validos y no estén almacenados en la base de datos, cuando el usuario presione el botón de INICIAR SESIÓN, entonces la aplicación le enviara un mensaje que le notifique al usuario que esos datos no están almacenados en la base de datos y que debe de registrarse.
 
+
+> ## 3. COMO conductor NECESITO que se me notifique cuando haya un bache cerca a mi ubicación PARA esquivarlo y así evitar accidentes
+> ### CRITERIOS DE ACEPTACIÓN
+> > Escenario 1:
+> > Dado que el usuario tenga activado el modo conducción cuando se encuentre en la base de datos un bache cercano a su ubicación, entonces la aplicación le avisará al usuario a través de una notificación Push Up.
+
+
+> ## 4. COMO conductor NECESITO ver las rutas que cuentan con un mejor estado PARA tener un recorrido menos riesgoso en cuanto a la cantidad de baches en las vías
+> ### CRITERIOS DE ACEPTACIÓN
+> > Escenario 1:
+Dado que el usuario se encuentra en modo conducción cuando la vía predeterminada para llegar al Destino no se encuentra en el mejor estado, y el sistema reconoce que hay vías alternas en mejor estado, entonces el sistema le recomendará estas vías al usuario.
 > ![Historias de Usuario](https://user-images.githubusercontent.com/55889668/88742579-2e99db00-d108-11ea-9a1f-6acc5f27acd7.png)
 > ## Criterios de Aceptación
 > > ![Criterios de Aceptación_1](https://user-images.githubusercontent.com/55889668/88742570-2cd01780-d108-11ea-8f51-781c2009dac2.png)
