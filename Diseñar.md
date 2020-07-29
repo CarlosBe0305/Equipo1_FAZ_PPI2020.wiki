@@ -10,6 +10,7 @@
 ![p7](https://user-images.githubusercontent.com/66378453/88743587-aa952280-d10a-11ea-981b-d4cd55cd2d17.PNG)
 ![p9](https://user-images.githubusercontent.com/66378453/88743929-943b9680-d10b-11ea-9956-d97adba9274a.PNG)
 ![p10](https://user-images.githubusercontent.com/66378453/88743932-99004a80-d10b-11ea-89e8-bea01c693282.PNG)
+![p5 1](https://user-images.githubusercontent.com/66378453/88856789-b5a78b80-d1ba-11ea-8db9-258044fbd0f0.PNG)
 
 # Historias de Usuario y Criterios de Aceptación
 
