@@ -62,7 +62,7 @@
 | 2. Politécnico Jaime Isaza Cadavid: interesados en brindar la asesoría para el desarrollo del producto.   | 2. Disminuir el número de daños automotores.   | 2. Reconocer los baches no registrados anteriormente.    | 2. Brindar conocimiento de los baches a la Secretaria de Infraestructura.   |
 | 3. Secretaria de Infraestructura de Medellín: interesada en conocer las condiciones de la malla vial de Medellín.   | 3. Tranquilidad y seguridad a la hora de conducir.   
 
-# Historias de Usuario
+# Historias de Usuario y Criterios de Aceptación
 
 > ## 1. COMO usuario no registrado NECESITO registrarme en la aplicación PARA ser reconocido por esta y poder hacer uso de los servicios que brinda
 > ### CRITERIOS DE ACEPTACIÓN
@@ -102,7 +102,7 @@ Dado que el usuario se encuentra en modo conducción cuando la vía predetermina
 
 
 > ## 5. COMO usuario NECESITO ver el mapa completo de Medellín PARA poder navegar en él y mantenerme Informado de cuales son las vías con mejor y peor estado para Conducir
-> ###CRITERIOS DE ACEPTACIÓN
+> ### CRITERIOS DE ACEPTACIÓN
 > > Escenario 1:
 Dado que el Usuario se encuentre en el Modo Exploración cuando deslice sobre el Mapa en la Pantalla, Entonces podrá visualizar las zonas del Mapa que no eran Visibles.
 
