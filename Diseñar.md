@@ -49,7 +49,12 @@
 Dado que el usuario se encuentra en modo conducción cuando la vía predeterminada para llegar al Destino no se encuentra en el mejor estado, y el sistema reconoce que hay vías alternas en mejor estado, entonces el sistema le recomendará estas vías al usuario.
 
 
-> ## 5. COMO usuario NECESITO ver el mapa completo de Medellín PARA poder navegar en él y mantenerme Informado de cuales son las vías con mejor y peor estado para Conducir
+> ## 5. COMO conductor NECESITO un asistente de voz PARA responder a las notificaciones y no poner en riesgo mi vida apartando la vista de la vía, teniendo así un recorrido mas seguro.
+> ### CRITERIOS DE ACEPTACIÓN
+> > Escenario 1:
+Dado que el usuario reciba una notificación Cuando deba proporcionar alguna información al sistema Entonces el asistente de voz sera utilizado para ello.
+
+> ## 6. COMO usuario NECESITO ver el mapa completo de Medellín PARA poder navegar en él y mantenerme Informado de cuales son las vías con mejor y peor estado para Conducir
 > ### CRITERIOS DE ACEPTACIÓN
 > > Escenario 1:
 Dado que el Usuario se encuentre en el Modo Exploración cuando deslice sobre el Mapa en la Pantalla, Entonces podrá visualizar las zonas del Mapa que no eran Visibles.
