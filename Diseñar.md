@@ -41,8 +41,7 @@
 > ## 3. COMO conductor NECESITO que se me notifique cuando haya un bache cerca a mi ubicación PARA esquivarlo y así evitar accidentes
 > ### CRITERIOS DE ACEPTACIÓN
 > > Escenario 1:
-> > Dado que el usuario tenga activado el modo conducción cuando se encuentre en la base de datos un bache cercano a su ubicación, entonces la aplicación le avisará al usuario a través de una notificación Push Up.
-
+> > Dado que el usuario tenga activado el modo conducción cuando se encuentre en la base de datos un bache cercano a su ubicación, entonces la aplicación le avisará al usuario a través de una notificación de voz.
 
 > ## 4. COMO conductor NECESITO ver las rutas que cuentan con un mejor estado PARA tener un recorrido menos riesgoso en cuanto a la cantidad de baches en las vías
 > ### CRITERIOS DE ACEPTACIÓN
