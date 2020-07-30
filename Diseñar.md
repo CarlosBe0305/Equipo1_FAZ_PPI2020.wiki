@@ -31,7 +31,6 @@
 
 
 > ## 2. COMO usuario ya registrado en la aplicación NECESITO iniciar sesión PARA ser reconocido por esta y poder hacer uso de los servicios que brinda.
-
 > ### CRITERIOS DE ACEPTACIÓN
 > > Escenario 1:
 > > Dado que el usuario haya ingresado sus datos en los campos y estos sean válidos y estos estén ya almacenados en la base de datos, cuando el usuario presione el botón de INICIAR SESIÓN, entonces el sistema permitirá al usuario ingresar a la aplicación.
@@ -39,24 +38,31 @@
 > > Escenario 2:
 > > Dado que el usuario haya ingresado sus datos en los campos de Inicio de sesión y estos sean validos y no estén almacenados en la base de datos, cuando el usuario presione el botón de INICIAR SESIÓN, entonces la aplicación le enviara un mensaje que le notifique al usuario que esos datos no están almacenados en la base de datos y que debe de registrarse.
 
+> ## 3. COMO usuario NECESITO editar mi perfil PARA mantener mi información actualizada y personalizar mi experiencia
+> ### CRITERIOS DE ACEPTACIÓN
+> > Escenario 1:
+> > Dado que el usuario quiera editar los datos de su perfil y estos nuevos datos no estén almacenados en la base de datos, cuando el usuario presione el botón de EDITAR, entonces el sistema guardara los cambios en la base de datos. 
 
-> ## 3. COMO conductor NECESITO que se me notifique cuando haya un bache cerca a mi ubicación PARA esquivarlo y así evitar accidentes
+> > Escenario 2:
+> > Dado que el usuario quiera editar los datos de su perfil y estos nuevos datos estén almacenados en a base de datos, cuando el usuario presione el botón EDITAR, entonces el sistema le informara al usuario que estos datos ya son existentes.
+
+> ## 4. COMO conductor NECESITO que se me notifique cuando haya un bache cerca a mi ubicación PARA esquivarlo y así evitar accidentes
 > ### CRITERIOS DE ACEPTACIÓN
 > > Escenario 1:
 > > Dado que el usuario tenga activado el modo conducción cuando se encuentre en la base de datos un bache cercano a su ubicación, entonces la aplicación le avisará al usuario a través de una notificación de voz.
 
-> ## 4. COMO conductor NECESITO ver las rutas que cuentan con un mejor estado PARA tener un recorrido menos riesgoso en cuanto a la cantidad de baches en las vías
+> ## 5. COMO conductor NECESITO ver las rutas que cuentan con un mejor estado PARA tener un recorrido menos riesgoso en cuanto a la cantidad de baches en las vías
 > ### CRITERIOS DE ACEPTACIÓN
 > > Escenario 1:
 Dado que el usuario se encuentra en modo conducción cuando la vía predeterminada para llegar al Destino no se encuentra en el mejor estado, y el sistema reconoce que hay vías alternas en mejor estado, entonces el sistema le recomendará estas vías al usuario.
 
 
-> ## 5. COMO conductor NECESITO un asistente de voz PARA responder a las notificaciones y no poner en riesgo mi vida apartando la vista de la vía, teniendo así un recorrido mas seguro.
+> ## 6. COMO conductor NECESITO un asistente de voz PARA responder a las notificaciones y no poner en riesgo mi vida apartando la vista de la vía, teniendo así un recorrido mas seguro.
 > ### CRITERIOS DE ACEPTACIÓN
 > > Escenario 1:
 Dado que el usuario reciba una notificación Cuando deba proporcionar alguna información al sistema Entonces el asistente de voz sera utilizado para ello.
 
-> ## 6. COMO usuario NECESITO ver el mapa completo de Medellín PARA poder navegar en él y mantenerme Informado de cuales son las vías con mejor y peor estado para Conducir
+> ## 7. COMO usuario NECESITO ver el mapa completo de Medellín PARA poder navegar en él y mantenerme Informado de cuales son las vías con mejor y peor estado para Conducir
 > ### CRITERIOS DE ACEPTACIÓN
 > > Escenario 1:
 Dado que el Usuario se encuentre en el Modo Exploración cuando deslice sobre el Mapa en la Pantalla, Entonces podrá visualizar las zonas del Mapa que no eran Visibles.
@@ -68,7 +74,7 @@ Dado que el Usuario se encuentre en el Modo Exploración cuando realice el gesto
 Dado que el Usuario se encuentre en el Modo Exploración cuando realice el gesto de alejar sobre el Mapa en la Pantalla, Entonces tendrá una imagen mas lejana de la zona en la que realizo el gesto.
 
 
-> ## 7. COMO usuario NECESITO poder acceder a una barra de búsqueda PARA poder consultar los lugares que necesito indagar, explorar y saber información como los baches en el recorrido de su encuentro y las vías alternas para un óptimo trayecto.
+> ## 8. COMO usuario NECESITO poder acceder a una barra de búsqueda PARA poder consultar los lugares que necesito indagar, explorar y saber información como los baches en el recorrido de su encuentro y las vías alternas para un óptimo trayecto.
 
 > ### CRITERIOS DE ACEPTACIÓN
 > > Escenario 1:
@@ -81,6 +87,7 @@ Dado que el usuario haya ingresado el nombre de un lugar en la barra de búsqued
 Dado que el usuario ingrese a la barra de búsqueda un lugar que no sea reconocido por el sistema, cuando presione buscar en la barra, entonces el sistema enviará un mensaje al usuario donde le notifique que no se ha encontrado un resultado con ese lugar.
 # Mapa de Historias de Usuario
 ![Mapa de Historias](https://user-images.githubusercontent.com/55889668/88864769-8c432b80-d1cb-11ea-960b-ea6dc75d4ca1.PNG)
+
 # [Prototipo de alta fidelidad con navegabilidad](https://xd.adobe.com/view/a3df8e33-85aa-4482-a8f1-f630e5789ddf-f68c/?fullscreen&hints=off)
 
 
