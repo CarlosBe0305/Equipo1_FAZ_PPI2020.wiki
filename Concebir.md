@@ -5,7 +5,7 @@
 ![Diagrama de Espina de Pescado](https://user-images.githubusercontent.com/66378453/85556196-3c7dad00-b5ec-11ea-8d05-acafa388c019.jpeg)
 
 # DECLARACIÓN DE LA SITUACIÓN DEL PROBLEMA
->En la ciudad de Medellín del departamento de Antioquia, los ciudadanos con vehículos automotores, han presentado una gran dificultad e impacto en cuanto a los huecos o baches en las vías primarias y secundarias, dado al desgaste de la infraestructura de la malla vial de esta metrópoli. Lo que repercute en accidentalidad, daños al automotor y exposición de la vida.
+>En la ciudad de Medellín capital del departamento de Antioquia, en Colombia; los ciudadanos con vehículos automotores, presentan una gran dificultad e impacto, en cuanto a los  baches, depresiones o cavidades que actualmente  las vías primarias y secundarias presentan, dado al desgaste de la infraestructura de la malla vial de esta metrópoli. Lo que repercute en accidentalidad, el flujo adecuado en la movilidad, daños al automotor y exposición de la vida.
 
 # DESCRIPCIÓN DE LOS INTERESADOS
 >##  Ciudadanos de la ciudad de Medellín con vehículos automotores
