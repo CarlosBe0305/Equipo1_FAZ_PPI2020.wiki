@@ -2,7 +2,9 @@
 # Prototipo Sucio o de Baja Fidelidad
 ![1](https://user-images.githubusercontent.com/66705180/90037888-581b4080-dc8a-11ea-9919-5f5ed8fd9ad6.PNG)
 ![2](https://user-images.githubusercontent.com/66705180/90037892-58b3d700-dc8a-11ea-886c-323f89ad2a8c.PNG)
+![16](https://user-images.githubusercontent.com/66705180/90041530-06c18000-dc8f-11ea-9b0f-8c5833147a56.PNG)
 ![3](https://user-images.githubusercontent.com/66705180/90037893-58b3d700-dc8a-11ea-8a0f-99ceadb2cbfe.PNG)
+![17](https://user-images.githubusercontent.com/66705180/90041533-075a1680-dc8f-11ea-8e75-866adbf61ee2.PNG)
 ![4](https://user-images.githubusercontent.com/66705180/90037895-594c6d80-dc8a-11ea-84c4-575e187cac87.PNG)
 ![5](https://user-images.githubusercontent.com/66705180/90037896-594c6d80-dc8a-11ea-87e6-e8771545bec0.PNG)
 ![6](https://user-images.githubusercontent.com/66705180/90037898-594c6d80-dc8a-11ea-82c0-24fde6b502cb.PNG)
