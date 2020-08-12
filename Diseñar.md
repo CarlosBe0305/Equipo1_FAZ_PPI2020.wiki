@@ -10,6 +10,11 @@
 ![8](https://user-images.githubusercontent.com/66705180/90037900-59e50400-dc8a-11ea-99eb-ec1ad0416631.PNG)
 ![9](https://user-images.githubusercontent.com/66705180/90037901-5a7d9a80-dc8a-11ea-913f-fdfec2c32022.PNG)
 ![10](https://user-images.githubusercontent.com/66705180/90037903-5a7d9a80-dc8a-11ea-8425-9e3421062d2c.PNG)
+![11](https://user-images.githubusercontent.com/66705180/90040750-f1982180-dc8d-11ea-8bbb-b3ebd07392b7.jpeg)
+![12](https://user-images.githubusercontent.com/66705180/90040753-f230b800-dc8d-11ea-9c34-8463a50463d9.jpeg)
+![13](https://user-images.githubusercontent.com/66705180/90040754-f230b800-dc8d-11ea-9df6-46f1b30c5b02.PNG)
+![14](https://user-images.githubusercontent.com/66705180/90040758-f2c94e80-dc8d-11ea-8b16-a371119ca65c.PNG)
+![15](https://user-images.githubusercontent.com/66705180/90040759-f2c94e80-dc8d-11ea-99d3-0d9555fbde9e.PNG)
 
 # Historias de Usuario y Criterios de Aceptación
 
