@@ -2,16 +2,15 @@
 # Prototipo Sucio o de Baja Fidelidad
 ![p1](https://user-images.githubusercontent.com/66378453/88743520-889ba000-d10a-11ea-99eb-7186e04d654d.PNG)
 ![p2](https://user-images.githubusercontent.com/66378453/88743530-8f2a1780-d10a-11ea-9e73-36553210ee6e.PNG)
-![p3](https://user-images.githubusercontent.com/66378453/88743545-92bd9e80-d10a-11ea-87b8-d3531c23c3fa.PNG)
-![p4](https://user-images.githubusercontent.com/66378453/88743550-96e9bc00-d10a-11ea-80a7-c8ce809bf1da.PNG)
-![p5 2](https://user-images.githubusercontent.com/66378453/88856997-1931b900-d1bb-11ea-90a0-74417b40439a.PNG)
+![8](https://user-images.githubusercontent.com/66705180/90031180-8e54c200-dc82-11ea-93be-8ea2819bb8c1.PNG)
+![10](https://user-images.githubusercontent.com/66705180/90030660-eccd7080-dc81-11ea-82c9-dc66494a1bab.PNG)
+![9](https://user-images.githubusercontent.com/66705180/90030659-ec34da00-dc81-11ea-9d7d-752cae3f1a81.PNG)
+![1](https://user-images.githubusercontent.com/66705180/90030650-ea6b1680-dc81-11ea-9dfc-9c4bb557b1b6.PNG)
+[p5 2](https://user-images.githubusercontent.com/66378453/88856997-1931b900-d1bb-11ea-90a0-74417b40439a.PNG)
 ![p6](https://user-images.githubusercontent.com/66378453/88857990-e5f02980-d1bc-11ea-96bd-f355428d481f.PNG)
 ![p8 1](https://user-images.githubusercontent.com/66378453/88858372-83e3f400-d1bd-11ea-86f5-11f6e20fb2f1.PNG)
+![4](https://user-images.githubusercontent.com/66705180/90031626-0e7b2780-dc83-11ea-9499-c35293827df7.PNG)
 ![p7](https://user-images.githubusercontent.com/66378453/88743587-aa952280-d10a-11ea-981b-d4cd55cd2d17.PNG)
-![p9](https://user-images.githubusercontent.com/66378453/88743929-943b9680-d10b-11ea-9956-d97adba9274a.PNG)
-![p10](https://user-images.githubusercontent.com/66378453/88743932-99004a80-d10b-11ea-89e8-bea01c693282.PNG)
-
-
 
 # Historias de Usuario y Criterios de Aceptación
 
