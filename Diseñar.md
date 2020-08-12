@@ -88,6 +88,6 @@ Dado que el usuario ingrese a la barra de búsqueda un lugar que no sea reconoci
 # Mapa de Historias de Usuario
 ![Mapa de Historias](https://user-images.githubusercontent.com/55889668/88864769-8c432b80-d1cb-11ea-960b-ea6dc75d4ca1.PNG)
 
-# [Prototipo de alta fidelidad con navegabilidad](https://xd.adobe.com/view/a3df8e33-85aa-4482-a8f1-f630e5789ddf-f68c/?fullscreen&hints=off)
+# [Prototipo de alta fidelidad con navegabilidad](https://xd.adobe.com/view/a3df8e33-85aa-4482-a8f1-f630e5789ddf-f68c/?fullscreen)
 
 
