@@ -93,9 +93,9 @@ Dado que el usuario ingrese a la barra de búsqueda un lugar que no sea reconoci
 # Mapa de Historias de Usuario
 ![Mapa de Historias](https://user-images.githubusercontent.com/55889668/88864769-8c432b80-d1cb-11ea-960b-ea6dc75d4ca1.PNG)
 
-![MapaF1](https://user-images.githubusercontent.com/66378453/90641066-66231100-e1f6-11ea-9ac7-a4e9fd5cc356.PNG)
-![MapaF2](https://user-images.githubusercontent.com/66378453/90641089-6d4a1f00-e1f6-11ea-82a3-70d439ff8217.PNG)
-![MapaF3](https://user-images.githubusercontent.com/66378453/90641108-73400000-e1f6-11ea-8023-272ac77fb0f1.PNG)
+# Mapa con Navegabilidad
+![Mapa de Navegabilidad](https://user-images.githubusercontent.com/55889668/90646236-9c638f00-e1fc-11ea-8b28-89c31a1ec495.png)
+
 
 
 # [Prototipo de alta fidelidad con navegabilidad](https://xd.adobe.com/view/a3df8e33-85aa-4482-a8f1-f630e5789ddf-f68c/?fullscreen)
