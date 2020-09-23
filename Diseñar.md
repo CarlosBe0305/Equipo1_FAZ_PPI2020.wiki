@@ -100,5 +100,4 @@ Dado que el usuario ingrese a la barra de búsqueda un lugar que no sea reconoci
 
 # [Prototipo de alta fidelidad con navegabilidad](https://xd.adobe.com/view/a3df8e33-85aa-4482-a8f1-f630e5789ddf-f68c/?fullscreen)
 
-# Modelo de Entidad Relación
-![Modelo_Entidad_Relacion](https://user-images.githubusercontent.com/66378453/94028424-7b550780-fd81-11ea-903d-608bd00527de.PNG)
+
