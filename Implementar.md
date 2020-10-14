@@ -1,9 +1,7 @@
 # Modelo de Entidad Relación
 ![Modelo_Entidad_Relacion](https://user-images.githubusercontent.com/66378453/94028424-7b550780-fd81-11ea-903d-608bd00527de.PNG)
 
-
-# Primera versión del producto mínimo viable
-## [Primera versión en Codesandbox](https://codesandbox.io/s/bumpy-roads-webapp-sswb0)
+[Primera versión del producto mínimo viable ](https://codesandbox.io/s/bumpy-roads-webapp-sswb0)
 
 # Inventarió de servicios 
 ### Get / Usuarios -> Registros de Usuario 
@@ -38,7 +36,7 @@ ListUsuarios: [Id del Usuario 1, Id del Usuario 2, …]}
 INFORMACION DE RECOLECCION DE BACHES
 
 Get / baches -> Registros de Baches
-Get / bache id (id del bache)  Registro Bache 
+Get / bache id (id del bache) -> Registro Bache 
 Post / bache -> JSON ( 
 Posición,
 Nivel de Gravedad,
@@ -51,7 +49,7 @@ Valor Z Acelerómetro)  -> Crea un bache
 Post / baches / bache -> JSON (idbache: id del bache,
 Listbaches: [Id del bache 1, Id del bache 2, …]} 
 
-Get / baches/ bache id (id del bache) / Usuarios/ usuario id (id del usuario)  Notificacion (bache( Listbaches: [Id del bache 1, Id del bache 2, …]}     ) JSON ( 
+Get / baches/ bache id (id del bache) / Usuarios/ usuario id (id del usuario) -> Notificacion (bache( Listbaches: [Id del bache 1, Id del bache 2, …]}     ) JSON ( 
 Posición,
 Nivel de Gravedad,
 Longitud,
