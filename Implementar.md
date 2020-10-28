@@ -34,7 +34,7 @@ ListUsuarios: [Id del Usuario 1, Id del Usuario 2, …]}
 
 INFORMACION DE RECOLECCION DE BACHES
 
-Get / baches -> Obtener Baches de la zona
+Post / baches -> Obtener Baches de la zona
 Post / bache id (id del bache) -> Registro Bache 
 Post / bache -> JSON ( 
 Posición,
