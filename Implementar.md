@@ -4,24 +4,30 @@
 # [Primera versión del producto mínimo viable ](https://codesandbox.io/s/bumpy-roads-webapp-sswb0)
 
 # Inventarió de servicios 
-Post / Usuarios/ usuario id (id del Usuario) -> Registro de Usuario  
-Post / usuario -> JSON (   
+## Información de Usuario  
+Post /usuario  ---> Crea un usuario  
+JSON {   
 teléfono: Número de teléfono,  
 nombre: Nombre de usuario,  
 apellido: Apellidos,  
 email: Correo electrónico,  
-password : Contraseña)  -> Crea un usuario  
+password : Contraseña}  
 
-Post / usuario /: id (Id del usuario) -> JSON (
-teléfono: Número de teléfono,
-nombre: Nombre de usuario,
-apellido: Apellidos,
-estado: (Valores a tomar: activo, inactivo)
-email: Correo electrónico)  -> Modifica un Usuario
 
-Post / pass / cambiar -> JSON (id: Id del usuario,
-password: Contraseña actual, 
-nuevoPass: Nueva contraseña] -> Actualiza la contraseña de un usuario (Solo para usuarios
+Put /usuario ---> Modifica un Usuario  
+JSON {  
+id: Id del usuario  
+teléfono: Número de teléfono,  
+nombre: Nombre de usuario,  
+apellido: Apellidos,  
+estado: (Valores a tomar: activo, inactivo)  
+email: Correo electrónico}  
+
+Post /pass/cambiar -> Actualiza la contraseña de un usuario (Solo para usuarios  
+JSON {  
+id: Id del usuario,  
+password: Contraseña actual,  
+nuevoPass: Nueva contraseña}  
 
 Post / pass / recuperar -> JSON {email: Correo electrónico} -> Envía un correo con un código para actualizar (Solo para usuarios)
 Post / pass / confirmar -> JSON {email: Correo electrónico,
