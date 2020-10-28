@@ -4,8 +4,7 @@
 # [Primera versión del producto mínimo viable ](https://codesandbox.io/s/bumpy-roads-webapp-sswb0)
 
 # Inventarió de servicios 
-### Get / Usuarios -> Registros de Usuario 
-Get / Usuarios/ usuario id (id del Usuario) -> Registro de Usuario 
+Post / Usuarios/ usuario id (id del Usuario) -> Registro de Usuario 
 Post / usuario -> JSON ( 
 teléfono: Número de teléfono,
 nombre: Nombre de usuario,
@@ -13,7 +12,7 @@ apellido: Apellidos,
 email: Correo electrónico
 password : Contraseña)  -> Crea un usuario
 
-Put / usuario /: id (Id del usuario) -> JSON (
+Post / usuario /: id (Id del usuario) -> JSON (
 teléfono: Número de teléfono,
 nombre: Nombre de usuario,
 apellido: Apellidos,
@@ -35,8 +34,8 @@ ListUsuarios: [Id del Usuario 1, Id del Usuario 2, …]}
 
 INFORMACION DE RECOLECCION DE BACHES
 
-Get / baches -> Registros de Baches
-Get / bache id (id del bache) -> Registro Bache 
+Get / baches -> Obtener Baches de la zona
+Post / bache id (id del bache) -> Registro Bache 
 Post / bache -> JSON ( 
 Posición,
 Nivel de Gravedad,
@@ -58,4 +57,4 @@ Valor X Acelerómetro,
 Valor Y Acelerómetro,
 Valor Z Acelerómetro)  -> Reconocimiento Bache
 Post / Notificacion -> JSON ( 
-Mensaje1, Mensaje2,…)
+Mensaje1, Mensaje2,…) -> Registrar notificaciones
