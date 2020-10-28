@@ -4,13 +4,13 @@
 # [Primera versión del producto mínimo viable ](https://codesandbox.io/s/bumpy-roads-webapp-sswb0)
 
 # Inventarió de servicios 
-Post / Usuarios/ usuario id (id del Usuario) -> Registro de Usuario 
-Post / usuario -> JSON ( 
-teléfono: Número de teléfono,
-nombre: Nombre de usuario,
-apellido: Apellidos,
-email: Correo electrónico
-password : Contraseña)  -> Crea un usuario
+Post / Usuarios/ usuario id (id del Usuario) -> Registro de Usuario  
+Post / usuario -> JSON (   
+teléfono: Número de teléfono,  
+nombre: Nombre de usuario,  
+apellido: Apellidos,  
+email: Correo electrónico,  
+password : Contraseña)  -> Crea un usuario  
 
 Post / usuario /: id (Id del usuario) -> JSON (
 teléfono: Número de teléfono,
