@@ -23,7 +23,7 @@ apellido: Apellidos,
 estado: (Valores a tomar: activo, inactivo)  
 email: Correo electrónico}  
 
-Post /pass/cambiar -> Actualiza la contraseña de un usuario (Solo para usuarios  
+Put /pass/cambiar -> Actualiza la contraseña de un usuario (Solo para usuarios  
 JSON {  
 id: Id del usuario,  
 password: Contraseña actual,  
@@ -33,10 +33,6 @@ Post / pass / recuperar -> JSON {email: Correo electrónico} -> Envía un correo
 Post / pass / confirmar -> JSON {email: Correo electrónico,
 password: Nueva contraseñal,
 código: código enviado} -> Actualiza la contraseña de un usuario (Solo para usuarios)
-
-Get / Usuarios / usuario /:IdUsuario (Id del usuario)  Retorna la lista del usuario a los que está asociado un usuario
-Post / Usuarios / usuario -> JSON (idUsuario: id del Usuario,
-ListUsuarios: [Id del Usuario 1, Id del Usuario 2, …]} 
 
 INFORMACION DE RECOLECCION DE BACHES
 
