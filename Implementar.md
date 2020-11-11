@@ -40,7 +40,7 @@ ListUsuarios: [Id del Usuario 1, Id del Usuario 2, …]}
 
 INFORMACION DE RECOLECCION DE BACHES
 
-Post / baches -> Obtener Baches de la zona
+Get / baches -> Obtener Baches de la zona
 Post / bache id (id del bache) -> Registro Bache 
 Post / bache -> JSON ( 
 Posición,
@@ -50,9 +50,6 @@ Velocidad,
 Valor X Acelerómetro,
 Valor Y Acelerómetro,
 Valor Z Acelerómetro)  -> Crea un bache
-
-Post / baches / bache -> JSON (idbache: id del bache,
-Listbaches: [Id del bache 1, Id del bache 2, …]} 
 
 Get / baches/ bache id (id del bache) / Usuarios/ usuario id (id del usuario) -> Notificacion (bache( Listbaches: [Id del bache 1, Id del bache 2, …]}     ) JSON ( 
 Posición,
