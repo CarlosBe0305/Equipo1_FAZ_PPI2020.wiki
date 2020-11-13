@@ -1,4 +1,5 @@
 # Modelo de Entidad Relación
+![01_Base de Datos ](https://user-images.githubusercontent.com/66374347/99094824-540d0080-25a2-11eb-9416-52f3f01072ef.jpg)
 
 # [Primera versión del producto mínimo viable ](https://codesandbox.io/s/bumpy-roads-webapp-sswb0)
 
