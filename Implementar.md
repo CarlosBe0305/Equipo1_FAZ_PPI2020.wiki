@@ -1,5 +1,5 @@
 # Modelo de Entidad Relación
-![](file:///C:/Users/Elizabeth/Downloads/01_Base%20de%20Datos.jpg)
+
 # [Primera versión del producto mínimo viable ](https://codesandbox.io/s/bumpy-roads-webapp-sswb0)
 
 # Inventarió de servicios 
