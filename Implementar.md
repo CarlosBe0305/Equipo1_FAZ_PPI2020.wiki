@@ -29,10 +29,11 @@ id: Id del usuario,
 password: Contraseña actual,  
 nuevoPass: Nueva contraseña}  
 
-Post / pass / recuperar -> JSON {email: Correo electrónico} -> Envía un correo con un código para actualizar (Solo para usuarios)
-Post / pass / confirmar -> JSON {email: Correo electrónico,
-password: Nueva contraseñal,
-código: código enviado} -> Actualiza la contraseña de un usuario (Solo para usuarios)
+Post / pass / recuperar -> JSON {email: Correo electrónico} -> Envía un correo con un código 
+para actualizar (Solo para usuarios)  
+Post / pass / confirmar -> JSON {email: Correo electrónico,  
+password: Nueva contraseñal,  
+código: código enviado} -> Actualiza la contraseña de un usuario (Solo para usuarios)  
 
 INFORMACION DE RECOLECCION DE BACHES
 
@@ -45,15 +46,16 @@ Longitud,
 Velocidad,
 Valor X Acelerómetro,
 Valor Y Acelerómetro,
-Valor Z Acelerómetro)  -> Crea un bache
+Valor Z Acelerómetro)  -> Crea un bache  
 
-Get / baches/ bache id (id del bache) / Usuarios/ usuario id (id del usuario) -> Notificacion (bache( Listbaches: [Id del bache 1, Id del bache 2, …]}     ) JSON ( 
-Posición,
-Nivel de Gravedad,
-Longitud,
-Velocidad,
-Valor X Acelerómetro,
-Valor Y Acelerómetro,
-Valor Z Acelerómetro)  -> Reconocimiento Bache
-Post / Notificacion -> JSON ( 
-Mensaje1, Mensaje2,…) -> Registrar notificaciones
+Get / baches/ bache id (id del bache) / Usuarios/ usuario id (id del usuario) JSON (  
+Posición,  
+Nivel de Gravedad,  
+Longitud,  
+Velocidad,  
+Valor X Acelerómetro,  
+Valor Y Acelerómetro,  
+Valor Z Acelerómetro)  -> Reconocimiento Bache  
+  
+Post / Notificacion -> JSON (   
+Mensaje1, Mensaje2,…) -> Registrar notificaciones  
